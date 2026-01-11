@@ -37,13 +37,13 @@ export default function Features({ item }: Props) {
             <div className={css.optionWrap}>
                 <h3>Vehicle details</h3>
                 <div className={css.divider}></div>
-                <div>
-                    <p>Form {item.form}</p>
-                    <p>Length {item.length}</p>
-                    <p>Width {item.width}</p>
-                    <p>Height {item.height}</p>
-                    <p>Tank {item.tank}</p>
-                    <p>Consumption {item.consumption}</p>
+                <div className={css.option}>
+                    <p>Form <span>{item.form}</span></p>
+                    <p>Length <span>{item.length}</span></p>
+                    <p>Width <span>{item.width}</span></p>
+                    <p>Height <span>{item.height}</span></p>
+                    <p>Tank <span>{item.tank}</span></p>
+                    <p>Consumption <span>{item.consumption}</span></p>
                 </div>
             </div>
         </div>

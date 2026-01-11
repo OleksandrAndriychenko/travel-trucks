@@ -52,5 +52,9 @@
     color: #475467;
     padding-bottom: 60px;
 }
+.wrapper{
+    display: flex;
+    gap: 40px;
+}
 
 

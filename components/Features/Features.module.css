@@ -28,9 +28,23 @@
 .optionWrap{
     margin-top: auto;
 }
+.optionWrap h3{
+    margin-bottom: 24px;
+}
 .divider {
     width: 100%;
     height: 1px;
     background-color: #DADDE1;
     margin-bottom: 24px;
+}
+.option{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.option p{
+    display: flex;
+}
+.option p span{
+    margin-left: auto;
 }

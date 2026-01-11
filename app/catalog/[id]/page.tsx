@@ -2,6 +2,7 @@ import { getSingleCamp } from "@/lib/api";
 import Image from "next/image";
 import css from "./TrucksCart.module.css"
 import Tabs from "@/components/Tabs/Tabs";
+import BookingForm from "@/components/BookingForm/BookingForm";
 
 type Props = {
     params: Promise<{ id: string }>;
@@ -33,7 +34,10 @@ const TrucksCart = async ({ params }: Props) => {
                 ))}
             </ul>
             <p className={css.description}>{response.description}</p>
-            <Tabs item={response}/>
+            <div className={css.wrapper}>
+                <Tabs item={response} />
+                <BookingForm/>
+            </div>
         </div>
     )
 }
