@@ -1,0 +1,26 @@
+.header{
+    background-color: #f7f7f7;
+    display: flex;
+    height: 72px;
+    gap: 450px;
+    padding-left: 64px;
+}
+.logo{
+    padding-top: 28px;
+}
+.navLinks{
+    display: flex;
+    padding-top: 24px;
+    gap: 32px;
+}
+.link {
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    color: #101828;
+}
+.link:hover{
+    color: #d84343;
+}

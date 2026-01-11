@@ -1,0 +1,36 @@
+.featuresWrap{
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    padding: 44px 80px;
+    width: 631px;
+    height: 588px;
+    background-color: #f7f7f7;
+}
+.categoriList{
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.categoriList li{
+    display: flex;
+    border-radius: 100px;
+    padding: 12px 18px;
+    background: #f2f4f7;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    color: #101828;
+    gap: 4px;
+    align-items: center;
+}
+.optionWrap{
+    margin-top: auto;
+}
+.divider {
+    width: 100%;
+    height: 1px;
+    background-color: #DADDE1;
+    margin-bottom: 24px;
+}

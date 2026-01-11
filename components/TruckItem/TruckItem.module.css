@@ -1,0 +1,110 @@
+.listItem p{
+    margin: 0;
+}
+.listItem{
+    border: 1px solid #dadde1;
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    gap: 24px;
+    max-width: 888px;
+}
+.image{
+    border-radius: 10px;
+    object-fit: cover;
+}
+.wrap{
+    flex-direction: column;
+    display: flex;
+    width: 524px;
+}
+.head{
+    display: flex;
+    margin-bottom: 8px;
+}
+.name{
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.33333;
+    color: #101828;
+}
+.priceWrap{
+    display: flex;
+    margin-left: auto;
+}
+.price{
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.33333;
+    color: #101828;
+}
+.heart{
+    margin-left: 13px;
+}
+.heart:hover:active{
+    filter: brightness(0) saturate(100%) invert(41%) sepia(89%) saturate(1031%) hue-rotate(338deg) brightness(97%) contrast(89%);
+}
+.ratingWrap{
+    display: flex;
+    margin-bottom: 24px;
+}
+.star{
+    filter: brightness(0) saturate(100%) invert(82%) sepia(43%) saturate(3297%) hue-rotate(359deg) brightness(103%) contrast(101%);
+    margin-right: 4px;
+}
+.rating{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #101828;
+    padding-right: 16px;
+}
+.description{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 525px;
+    padding-bottom: 24px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #475467;
+}
+.location{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #101828;
+}
+.categoriList{
+    display: flex;
+    gap: 8px;
+}
+.categoriList li{
+    border-radius: 100px;
+    padding: 12px 18px;
+    background: #f2f4f7;
+    mix-blend-mode: multiply;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    color: #101828;
+}
+.cartBtn{
+    border-radius: 200px;
+    width: 166px;
+    height: 56px;
+    background: #e44848;
+    border-radius: 200px;
+    width: 166px;
+    height: 56px;
+    margin-top: auto;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: -0.01em;
+    color: #fff;
+    text-align: center;
+    padding: 16px;
+}
